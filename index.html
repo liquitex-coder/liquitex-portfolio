@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>liquitex — AI-era Security &amp; Verification Engineer</title>
+  <meta name="description" content="Not &#x27;the code looks fine&#x27; — the gap between what an agent said it did and what the diff actually shows. Deterministic, LLM-free in the verdict, and honest about its limits." />
+  <meta name="color-scheme" content="dark" />
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <canvas id="bg" aria-hidden="true"></canvas>
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="liquitex home">liquitex<span class="brand-dot">.</span></a>
+    <nav class="nav" aria-label="Primary">
+      <a href="#platform">Platform</a>
+      <a href="#thesis">Thesis</a>
+      <a href="#work">Work</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+  <main id="main">
+    <section id="top" class="hero" aria-labelledby="hero-title">
+      <p class="eyebrow"><span class="blink">▍</span> AI-era Security &amp; Verification Engineer</p>
+      <h1 id="hero-title" class="hero-title">I build systems that verify<br /><span class="accent">what AI actually did.</span></h1>
+      <p class="lede">Not &#x27;the code looks fine&#x27; — the gap between what an agent said it did and what the diff actually shows. Deterministic, LLM-free in the verdict, and honest about its limits.</p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="#platform">See the platform →</a>
+        <a class="btn btn-ghost" href="#contact">Get in touch</a>
+      </div>
+      <ul class="stat-row" aria-label="At a glance">
+        <li><strong>4</strong><span>cooperating systems</span></li>
+        <li><strong>L0–L3</strong><span>auto-graded security</span></li>
+        <li><strong>0</strong><span>paper-tiger requirements</span></li>
+      </ul>
+    </section>
+    <section id="platform" class="section" aria-labelledby="platform-title">
+      <p class="kicker">The product</p>
+      <h2 id="platform-title">The Claim Platform</h2>
+      <p class="section-lede">Four members that build software <em>by construction</em> and then prove it — independently, deterministically, with a human accountable at the end.</p>
+      <div class="cards">
+        <article class="card">
+          <span class="card-tag">auditor</span>
+          <h3>Claim-Auditor</h3>
+          <p>An LLM-free, self-introspecting code auditor: spec↔code drift, false commit claims, resurrected discarded designs, illegitimate test-count reduction — plus a Critical Taboo Gate for catastrophic, irreversible operations.</p>
+          <p class="card-meta">deterministic · LLM-free verdict · self-applied</p>
+        </article>
+        <article class="card">
+          <span class="card-tag">builder</span>
+          <h3>Claim-Builder</h3>
+          <p>A generator/orchestrator that classifies each requirement by how it can be checked, builds into a constrained scaffold, attacks the result, and hands it to the auditor. Database design &amp; query-correctness know-how included.</p>
+          <p class="card-meta">decidability taxonomy · rebuttal layer · honest assurance</p>
+        </article>
+        <article class="card">
+          <span class="card-tag">security</span>
+          <h3>Claim-Security</h3>
+          <p>Security built in from the start. A sealed, non-user-tamperable sandbox constructs and fires known and novel attacks, proposes grounded countermeasures, and adopts them through the rebuttal layer. L0–L3 grades; daily-refreshed intel.</p>
+          <p class="card-meta">self-attack · OWASP-LLM · MITRE ATLAS · fail-closed</p>
+        </article>
+        <article class="card">
+          <span class="card-tag">console</span>
+          <h3>Claim-Console</h3>
+          <p>The human control surface: pick the security grade and adoption mode, choose which verified intel feeds and product plugins are on. Choices, never weapons.</p>
+          <p class="card-meta">user decisions · escalate-only · auditable</p>
+        </article>
+      </div>
+    </section>
+    <section id="thesis" class="section thesis" aria-labelledby="thesis-title">
+      <p class="kicker">The thesis</p>
+      <h2 id="thesis-title">AI proposes. The machine disposes. A human signs.</h2>
+      <pre class="flow" aria-label="Construction loop"><code>AI proposes  →  adversarial rebuttal  →  deterministic audit  →  human signs  →  DELIVERED</code></pre>
+      <ul class="principles">
+        <li>No paper tigers. Every requirement is witnessed by a passing test, enforced in CI.</li>
+        <li>Honest assurance. A clean verdict certifies the absence of a known bad pattern, not correctness.</li>
+        <li>Narrow what&#x27;s decidable. Schema/type conformance, query equivalence, the double-entry invariant — pushed to proven; only intent stays human.</li>
+        <li>Sealed self-attack. The security tool attacks itself in containment and never becomes a weapon.</li>
+      </ul>
+    </section>
+    <section id="work" class="section" aria-labelledby="work-title">
+      <p class="kicker">Selected work</p>
+      <h2 id="work-title">What I've shipped</h2>
+      <div class="work-list">
+        <article class="work-item">
+          <h3>Claim platform <span class="work-kind">— AI-secure software construction</span></h3>
+          <p>A four-repo system that takes a requirements definition and builds a product: classified, generated, self-attacked, audited, signed. Ran SaaS and ERP-class engagements end-to-end.</p>
+        </article>
+        <article class="work-item">
+          <h3>Deterministic verification <span class="work-kind">— claim-vs-reality detection</span></h3>
+          <p>AST-based, LLM-free detectors for the gap between an agent&#x27;s claims and the actual diff, with a measured precision/recall harness.</p>
+        </article>
+        <article class="work-item">
+          <h3>AI-era security engineering <span class="work-kind">— OWASP-LLM · MITRE ATLAS · NIST AI RMF</span></h3>
+          <p>Threat modeling and a continuous, sandboxed red-team loop for adaptive AI adversaries, with grounded, literature-cited mitigations.</p>
+        </article>
+      </div>
+    </section>
+    <section id="contact" class="section contact" aria-labelledby="contact-title">
+      <p class="kicker">Contact</p>
+      <h2 id="contact-title">Let's build something that holds up.</h2>
+      <p class="section-lede">Security review, verification tooling, or AI-secure construction — I'd like to hear about it.</p>
+      <div class="contact-links">
+        <a class="btn btn-primary" href="mailto:liquitex@gmail.com">liquitex@gmail.com</a>
+        <a class="btn btn-ghost" href="https://github.com/liquitex-coder" rel="me noopener" target="_blank">GitHub ↗</a>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <p>© <span id="year">2026</span> liquitex · Built by the Claim builder, verified by machine.</p>
+  </footer>
+  <script src="main.js" defer></script>
+</body>
+</html>
